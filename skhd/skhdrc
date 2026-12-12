@@ -142,8 +142,11 @@
 #shift + cmd - l : chunkc tiling::window --warp east
 
 # make floating window fill screen modulo top bar
-#cmd - m     : yabai -m window --grid 240:240:1:1:238:238
-cmd - m     : yabai -m window --grid 240:240:1:8:238:230
+# notch version
+cmd - m     : yabai -m window --grid 240:240:1:1:238:238
+
+# no notch version
+#cmd - m     : yabai -m window --grid 240:240:1:8:238:230
 
 # make floating almost window fill screen
 #cmd + shift - m     : yabai -m window --grid 240:240:1:2:238:236
