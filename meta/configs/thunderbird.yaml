@@ -1,0 +1,13 @@
+- defaults: # TODO: wouldn't it be nice if dotbot supported includes?
+    link:
+      create: true
+      relink: true
+    shell:
+      stdout: true
+      stderr: true
+
+- shell:
+    -
+      command: echo "\e[0;33mThunderbird configs must be manually copied or linked into your profile folder! E.g. on MacOS this is probably something like ~/Library/Thunderbird/Profiles/profile hash/chrome.\e[0m"
+      description: Notice!
+      quiet: true
