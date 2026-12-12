@@ -1,0 +1,17 @@
+/*@namespace url("http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul");*/
+/* set default namespace to XUL */
+
+#threadTree tbody [data-properties~="unread"] {
+  font-family : Arial !important;
+  font-weight: Bold !important;
+  color: #FFFF00 !important;
+  background-color: #333333 !important;
+}
+
+#threadTree tbody [data-properties~="unread"].selected {
+  font-family : Arial !important;
+  font-weight: Bold !important;
+  color: #FFFF00 !important;
+  background-color: #B787F5 !important;
+}
+
