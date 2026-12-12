@@ -1,0 +1,41 @@
+# the scripting-addition must be loaded manually if
+# you are running yabai on macOS Big Sur. Uncomment
+# the following line to have the injection performed
+# when the config is executed during startup.
+#
+# for this to work you must configure sudo such that
+# it will be able to run the command without password
+
+yabai -m signal --add event=dock_did_restart action="sudo yabai --load-sa"
+sudo yabai --load-sa
+
+# enable debug log under /tmp/yabai
+yabai -m config debug_output on
+
+#yabai -m space --layout bsp
+yabai -m space --layout float
+
+#yabai -m config top_padding 12
+#yabai -m config top_padding 12
+#yabai -m config top_padding 12
+#yabai -m config top_padding 12
+
+# Measurements for simple-bar
+#yabai -m config external_bar main:38:0
+
+# Measurements for MacOS menu bar
+yabai -m config external_bar main:2:0
+
+
+# float system preferences
+yabai -m rule --add app="^System Preferences$" manage=off
+
+#yabai -m space 1 --label terminal
+#yabai -m space 2 --label web
+#yabai -m space 3 --label emacs
+#yabai -m space 4 --label calendar
+#yabai -m space 10 --label email
+
+# refresh my Übersicht bar when the space changes
+yabai -m signal --add event=space_changed \
+    action="osascript -e 'tell application \"Übersicht\" to refresh widget id \"spaces-widget\"'"
