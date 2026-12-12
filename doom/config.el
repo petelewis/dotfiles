@@ -188,7 +188,8 @@
 
 
 ;;; Latex
-(setq +latex-viewers '(evince))
+;;(setq +latex-viewers '(evince))
+(setq +latex-viewers '(skim.app))
 
 
 ;;; Projectile
