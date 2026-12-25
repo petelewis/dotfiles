@@ -155,7 +155,7 @@ cmd - m     : yabai -m window --grid 240:240:1:0:238:238
 
 
 # make floating window fill the middle 50%
-cmd + shift - m     : yabai -m window --grid 240:240:20:0:190:238
+cmd + shift - m     : yabai -m window --grid 240:240:25:0:185:238
 
 # make floating window fill the left 25%
 cmd + shift - h     : yabai -m window --grid 240:240:1:1:58:238
